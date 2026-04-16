@@ -1,0 +1,45 @@
+body {
+  background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a8baa77f-c488-4769-bb75-a8a228144b41/dggcyz1-9760294f-df84-4898-8e80-fad41cf3724b.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hOGJhYTc3Zi1jNDg4LTQ3NjktYmI3NS1hOGEyMjgxNDRiNDEvZGdnY3l6MS05NzYwMjk0Zi1kZjg0LTQ4OTgtOGU4MC1mYWQ0MWNmMzcyNGIuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.54ga7iLgr47le7hFJMwOoRp3ZiaKx6_p14Jy8c_ekb0');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+  height: 100vh;
+  margin: 0%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: -30%;
+  margin-right: 0%;
+  
+
+}
+div {
+  
+    height: 300px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+
+   background: transparent;
+   backdrop-filter: blur(8px);
+        flex-direction: column;
+
+  
+}
+.s{
+    height: 150px;
+    margin-top: 30%;
+    width: 70px;
+    margin-right: 20%;
+    background-color: gray;
+      margin-left: 40%;
+      margin-top: 0%;
+
+}
+
